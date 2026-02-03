@@ -1,0 +1,11 @@
+package model;
+
+public enum EventType {
+    ORDER_PLACED,
+    ORDER_CANCELED,
+    PAYMENT_FAILED,
+    ORDER_FAILED,
+    PASSWORD_RESET,
+    ABANDONDED_CART,
+    ABANDONED_CHECKOUT
+}
